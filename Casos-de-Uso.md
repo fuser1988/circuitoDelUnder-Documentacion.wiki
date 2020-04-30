@@ -1,6 +1,6 @@
 # Casos de Uso
 
-![Diagrama de Casos de Uso](https://github.com/fuser1988/circuitoDelUnder-Documentacion/blob/master/diagrama-caso-de-uso.png)
+![Diagrama de Casos de Uso](https://github.com/fuser1988/circuitoDelUnder-Documentacion/blob/master/diagrama-caso-de-uso.jpg)
 
 **Registrarse:**
 - El usuario debe logearse con facebook
