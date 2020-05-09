@@ -1,6 +1,6 @@
-## Entrega 1
+# Entrega 1
 
-# Casos de Uso
+## Casos de Uso
 
 ![Diagrama de Casos de Uso](https://github.com/fuser1988/circuitoDelUnder-Documentacion/blob/master/diagrama-caso-de-uso-entrega1.jpg)
 
