@@ -10,3 +10,4 @@ el Circuito del under busca conectar a estas bandas que se auto gestionan y a la
 El objetivo principal de circuito del under es apoyar la cultura musical under difundiendo recitales y fomentando la auto organización de los mismos al conectar bandas de diferentes lugares.
 
 ## Alcance
+Para este proyecto vamos a implementar los Flujos principales que nos permitan ver los diferentes recitales que hay en una zona o de un determinado genero. También se podrá acceder a la información de las bandas que participan del recital y conocer parte de su material musical.Por otro lado también se implementaran los flujos principales que nos permitan registrar a una banda, crear perfil con información y material de la misma, crear un recital ,unirse a un recital y convocar a otras bandas que estén registradas en la aplicación a participar de un recital. 
