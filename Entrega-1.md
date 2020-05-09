@@ -10,7 +10,7 @@
 - El sistema mostrará la lista de recitales asociadas a ese genero
 
 **Crear Recital:**
-- Luego que el usuario se registre puede crear un recital con sus datos
+- El usuario puede crear un recital con sus datos
 
 **Ver Recital**:
 - Luego de que el usuario elija un recital, podrá acceder al perfil del mismo
