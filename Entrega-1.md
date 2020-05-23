@@ -10,7 +10,7 @@
 - El sistema mostrará la lista de recitales asociadas a ese genero
 
 **Crear Recital:**
-- El usuario puede crear un recital con sus datos
+- Un usuario entra a la seccion de carga de recital, llenar el formulario con los datos del recital y presiona el botón  aceptar para guardar el recital creado en el sistema.
 
 **Ver Recital**:
 - Luego de que el usuario elija un recital, podrá acceder al perfil del mismo
