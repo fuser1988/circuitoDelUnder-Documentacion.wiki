@@ -3,29 +3,35 @@
 ![Diagrama de Casos de Uso](https://github.com/fuser1988/circuitoDelUnder-Documentacion/blob/master/Circuitodelunder-Final.jpg)
 
 **Registrarse:**
-- El usuario debe logearse con facebook
-- El sistema validará que las credenciales sean correctas
+- El usuario se loguea con facebook.
+- El sistema validará que las credenciales sean correctas.
 
-**Buscar recitales:**
-- El usuario elige un genero
-- El sistema mostrará la lista de recitales asociadas a ese genero
+**Buscar recitales por género:**
+- El usuario ingresa un genero.
+- El sistema mostrará la lista de recitales asociadas a ese genero.
+
+**Buscar recitales por ubicación:**
+- El usuario ingresa un su ubicación en un mapa.
+- El sistema mostrará la lista de recitales más cercanos a esa ubicación.
+
+**Buscar recitales de una banda:**
+- El usuario ingresa a la pagina detalle recital y presiona el link de próximas fechas.
+- El sistema mostrará la lista de recitales de esa banda.
 
 **Ver perfil de banda**:
-- Luego de que el usuario elija una banda, podrá acceder al perfil del mismo
-- El usuario podrá visualizar los datos específicos de la banda
-
-**Unirse a recital:**
-- Luego de que el usuario busque una clase
-- El usuario elegirá algún recital disponible para unirse
-- El usuario solicita unirse al recital
-- El sistema verificara al usuario para poder unirse
-
-**Contactar bandas:**
-- El usuario debe crear un recital abierto especifico para que otros usuario puedan participar
-- El usuario debe postear el recital
+- El usuario elije una banda y accede al perfil de la misma.
+- El usuario podrá visualizar los datos específicos de la banda.
 
 **Crear recital:**
-- Luego que el usuario se registre puede crear un recital con sus datos
+- El usuario loguedo con banda creada crea un recital con sus datos correspondientes.
 
 **Crear banda**:
-- Luego de que el usuario se registre puede crear un banda con sus datos
+- El usuario loguedo crea un banda con sus datos correspondientes.
+
+**Crear iniciativa de recital:**
+- El usuario logueado con banda crea un iniciativa de recital para que otras bandas puedan ponerse en contacto para participar.
+
+**Contactar banda para unirse a un recital:**
+- El usuario logueado con banda envía un mensaje de Whathsapp a la banda que publico una iniciativa de recital.
+
+
