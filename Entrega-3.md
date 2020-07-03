@@ -7,4 +7,3 @@
 **Buscar Banda:**
 - El usuario ingresa un nombre de banda
 - El sistema mostrará la lista de bandas asociadas a ese nombre
-- El usuario podrá visualizar los datos específicos de la banda
