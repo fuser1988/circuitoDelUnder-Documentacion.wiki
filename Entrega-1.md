@@ -2,7 +2,7 @@
 
 ## Casos de Uso
 
-![Diagrama de Casos de Uso](https://github.com/fuser1988/circuitoDelUnder-Documentacion/blob/master/Circuito del under-entrega 1.jpg)
+![Diagrama de Casos de Uso](https://github.com/fuser1988/circuitoDelUnder-Documentacion/blob/master/Circuitodelunder-entrega 1.jpg)
 
 
 **Buscar Recital:**
