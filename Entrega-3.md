@@ -2,7 +2,7 @@
 
 ## Casos de Uso
 
-![Diagrama de Casos de Uso](https://github.com/fuser1988/circuitoDelUnder-Documentacion/blob/master/diagrama-caso-de-uso-entrega3.jpg)
+![Diagrama de Casos de Uso](https://github.com/fuser1988/circuitoDelUnder-Documentacion/blob/master/Circuitodelunder-entrega3.jpg)
 
 **Objetivo Home**:
 - Especificación de cuál es el objetivo de la pagina y accesos rápidos búsquedas en el home
